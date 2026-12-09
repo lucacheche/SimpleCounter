@@ -13,4 +13,3 @@ There is no lint, typecheck, or real test suite. `npm test` is a stub that alway
 
 - Buttons use inline `onclick` to global functions (`aumentar`, `reducir`, `reiniciar`), so renaming a handler means editing both `index.html` and `main.js`.
 - State is the in-memory `cuenta` variable only — no persistence; reload resets to 0. `reducir()` clamps at 0 (its no-op branch does not re-render).
-- Only `README.md` is git-tracked; `package.json`, `package-lock.json`, `public/`, and `node_modules/` are untracked, and there is no `.gitignore`. Do not commit `node_modules/`.
